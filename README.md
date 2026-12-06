@@ -3,6 +3,7 @@
 Scrum project management for **EcoBite UM**, a website for finding sustainable and halal eateries on the Universiti Malaya campus. It has an interactive map, ratings and reviews, filters, a leaderboard and a data dashboard.
 
 Project Management group project (10 members). 
+
 My role was **Project Manager**: planning, scheduling, budgeting, risk management and stakeholder coordination.
 
 **Tools:** Scrum, ClickUp (Gantt and task tracking), Kanban retrospectives, Excel, Wix, Google Meet
